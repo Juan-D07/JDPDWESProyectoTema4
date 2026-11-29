@@ -1,5 +1,6 @@
 USE DBJDPDWESProyectoTema4;
 
+--Insercion de departamentos
 INSERT INTO T02_Departamento VALUES
 ('VTA', 'Departamento de Ventas y Comercialización', '2015-01-15 09:00:00', 1250500.75, NULL),
 ('RCH', 'Recursos Humanos y Talento', '2015-01-15 09:00:00', 45000.00, NULL),
