@@ -1,6 +1,4 @@
-USE DBJDPDWESProyectoTema4;
 -- crear tabla
-
 CREATE TABLE IF NOT EXISTS T02_Departamento (
     T02_CodDepartamento VARCHAR(3) PRIMARY KEY,
     T02_DescDepartamento VARCHAR(255),

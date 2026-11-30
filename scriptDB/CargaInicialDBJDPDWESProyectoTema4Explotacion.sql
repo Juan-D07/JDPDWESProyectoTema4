@@ -1,4 +1,3 @@
-USE DBJDPDWESProyectoTema4;
 
 --Insercion de departamentos
 INSERT INTO T02_Departamento VALUES
