@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<departamentos>
+  <departamento>
+    <CodDepartamento>AFC</CodDepartamento>
+    <DescDepartamento>descripciion</DescDepartamento>
+    <FechaCreacionDepartamento>2026-11-12 00:00:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>10.12</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>DAE</CodDepartamento>
+    <DescDepartamento>descripciion</DescDepartamento>
+    <FechaCreacionDepartamento>2026-11-02 00:00:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>10.12</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>DAW</CodDepartamento>
+    <DescDepartamento>descripciion</DescDepartamento>
+    <FechaCreacionDepartamento>2026-11-04 00:00:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>10.12</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>FIN</CodDepartamento>
+    <DescDepartamento>Finanzas, Contabilidad y Tesorería</DescDepartamento>
+    <FechaCreacionDepartamento>2015-01-15 09:00:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>320000</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>ING</CodDepartamento>
+    <DescDepartamento>Ingeniería y Desarrollo de Software</DescDepartamento>
+    <FechaCreacionDepartamento>2018-06-01 10:30:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>850200</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>MKT</CodDepartamento>
+    <DescDepartamento>Marketing Digital</DescDepartamento>
+    <FechaCreacionDepartamento>2019-02-20 08:15:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>150000</VolumenDeNegocio>
+    <FechaBajaDepartamento>2025-12-31 18:00:00</FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>RCH</CodDepartamento>
+    <DescDepartamento>Recursos Humanos y Talento</DescDepartamento>
+    <FechaCreacionDepartamento>2015-01-15 09:00:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>45000</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+  <departamento>
+    <CodDepartamento>VTA</CodDepartamento>
+    <DescDepartamento>Departamento de Ventas y Comercialización</DescDepartamento>
+    <FechaCreacionDepartamento>2015-01-15 09:00:00</FechaCreacionDepartamento>
+    <VolumenDeNegocio>1250500</VolumenDeNegocio>
+    <FechaBajaDepartamento></FechaBajaDepartamento>
+  </departamento>
+</departamentos>

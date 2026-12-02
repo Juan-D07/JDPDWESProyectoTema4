@@ -74,6 +74,7 @@
                     </form>  
             </div>
             <?php
+            if (empty($aError["busquedaDescripcion"])){
                 //Cargar la variable $aRespuestas y tratamiento de datos OK
                 $aRespuesta["busquedaDescripcion"]= isset($_REQUEST['busquedaDescripcion'])?htmlspecialchars($_REQUEST["busquedaDescripcion"]):"";
 
@@ -114,7 +115,7 @@
                 } finally {
                     unset($miDB);    
                 }     
-            
+            }
                 ?>
 
             </section>

@@ -1,0 +1,58 @@
+[
+    {
+        "CodDepartamento": "AFC",
+        "DescDepartamento": "descripciion",
+        "FechaCreacionDepartamento": "2026-11-12 00:00:00",
+        "VolumenDeNegocio": 10.12,
+        "FechaBajaDepartamento": null
+    },
+    {
+        "CodDepartamento": "DAE",
+        "DescDepartamento": "descripciion",
+        "FechaCreacionDepartamento": "2026-11-02 00:00:00",
+        "VolumenDeNegocio": 10.12,
+        "FechaBajaDepartamento": null
+    },
+    {
+        "CodDepartamento": "DAW",
+        "DescDepartamento": "descripciion",
+        "FechaCreacionDepartamento": "2026-11-04 00:00:00",
+        "VolumenDeNegocio": 10.12,
+        "FechaBajaDepartamento": null
+    },
+    {
+        "CodDepartamento": "FIN",
+        "DescDepartamento": "Finanzas, Contabilidad y Tesorer\u00eda",
+        "FechaCreacionDepartamento": "2015-01-15 09:00:00",
+        "VolumenDeNegocio": 320000,
+        "FechaBajaDepartamento": null
+    },
+    {
+        "CodDepartamento": "ING",
+        "DescDepartamento": "Ingenier\u00eda y Desarrollo de Software",
+        "FechaCreacionDepartamento": "2018-06-01 10:30:00",
+        "VolumenDeNegocio": 850200,
+        "FechaBajaDepartamento": null
+    },
+    {
+        "CodDepartamento": "MKT",
+        "DescDepartamento": "Marketing Digital",
+        "FechaCreacionDepartamento": "2019-02-20 08:15:00",
+        "VolumenDeNegocio": 150000,
+        "FechaBajaDepartamento": "2025-12-31 18:00:00"
+    },
+    {
+        "CodDepartamento": "RCH",
+        "DescDepartamento": "Recursos Humanos y Talento",
+        "FechaCreacionDepartamento": "2015-01-15 09:00:00",
+        "VolumenDeNegocio": 45000,
+        "FechaBajaDepartamento": null
+    },
+    {
+        "CodDepartamento": "VTA",
+        "DescDepartamento": "Departamento de Ventas y Comercializaci\u00f3n",
+        "FechaCreacionDepartamento": "2015-01-15 09:00:00",
+        "VolumenDeNegocio": 1250500,
+        "FechaBajaDepartamento": null
+    }
+]
